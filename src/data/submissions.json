@@ -1,0 +1,55 @@
+[
+  {
+    "examId": "7fcb19d9-25cb-4136-bad7-c40c5f70d9a2",
+    "hoTen": "nam",
+    "tracNghiemDapAn": [
+      1,
+      null,
+      1,
+      null,
+      null,
+      2,
+      0,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "tuLuanDapAn": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "tuLuanImages": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "soCauDung": 1,
+    "diemTracNghiem": 0.25,
+    "tongDiemTracNghiem": 3,
+    "id": "173c317a-6f65-48f0-b7d2-bcf4cad52c45",
+    "nopLuc": "2026-07-04T18:36:55.653Z",
+    "trangThai": "DA_CHAM",
+    "diemTuLuan": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "tongDiemTuLuan": 0,
+    "nhanXet": ""
+  }
+]

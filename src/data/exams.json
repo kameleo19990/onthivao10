@@ -1,0 +1,838 @@
+[
+  {
+    "tenMaTran": "Chuẩn Phú Thọ (2026-2027)",
+    "meta": {
+      "soGdDt": "SỞ GIÁO DỤC VÀ ĐÀO TẠO ...",
+      "truong": "TRƯỜNG ...",
+      "namHoc": "2026 - 2027",
+      "thoiGian": "120 phút"
+    },
+    "tracNghiem": [
+      {
+        "id": "d26-tn-01",
+        "loaiCau": "TN",
+        "chuyenDe": "Phương trình - Hệ phương trình",
+        "mucDo": "NB",
+        "diem": 0.25,
+        "noiDung": "Phương trình nào sau đây là phương trình bậc nhất hai ẩn x, y?",
+        "phuongAn": [
+          "7x + 10y = −3",
+          "x² + y = 2",
+          "xy = 6",
+          "x + y³ = 4"
+        ],
+        "dapAnDung": 0,
+        "loiGiai": "Chỉ 7x+10y=−3 có dạng ax+by=c, không chứa lũy thừa cao hơn 1 hay tích các ẩn.",
+        "nguon": "Đề số 26 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "cdc8ae6c-d81d-404f-952d-ed36d1f33251",
+        "loaiCau": "TN",
+        "chuyenDe": "Phương trình - Hệ phương trình",
+        "mucDo": "NB",
+        "diem": 0.25,
+        "noiDung": "Giá trị x = 3 là nghiệm của phương trình nào sau đây?",
+        "phuongAn": [
+          "2x + 1 = 5",
+          "3x - 2 = 7",
+          "x + 5 = 9",
+          "4x - 1 = 10"
+        ],
+        "dapAnDung": 1,
+        "loiGiai": "Thay x = 3 vào từng phương trình:\nA. 2(3) + 1 = 7 ≠ 5\nB. 3(3) - 2 = 9 - 2 = 7. Vậy x = 3 là nghiệm của phương trình này.\nC. 3 + 5 = 8 ≠ 9\nD. 4(3) - 1 = 11 ≠ 10",
+        "nguon": "AI Generated"
+      },
+      {
+        "id": "d26-tn-03",
+        "loaiCau": "TN",
+        "chuyenDe": "Phương trình - Hệ phương trình",
+        "mucDo": "TH",
+        "diem": 0.25,
+        "noiDung": "Hệ phương trình {x + y = 27; 2x − y = 3} có nghiệm (x₀; y₀). Giá trị x₀ bằng",
+        "phuongAn": [
+          "10",
+          "27",
+          "17",
+          "3"
+        ],
+        "dapAnDung": 0,
+        "loiGiai": "Cộng hai phương trình: 3x=30 ⟹ x=10, y=17.",
+        "nguon": "Đề số 26 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "99d6c6be-a229-4a78-af89-a51897d8ba9c",
+        "loaiCau": "TN",
+        "chuyenDe": "Phương trình - Hệ phương trình",
+        "mucDo": "TH",
+        "diem": 0.25,
+        "noiDung": "Cho phương trình x^2 - 5x + 3 = 0. Tổng hai nghiệm (nếu có) của phương trình là:",
+        "phuongAn": [
+          "5",
+          "-5",
+          "3",
+          "-3"
+        ],
+        "dapAnDung": 0,
+        "loiGiai": "Phương trình đã cho là x^2 - 5x + 3 = 0.\nĐể phương trình có nghiệm, ta kiểm tra biệt thức delta = b^2 - 4ac = (-5)^2 - 4 * 1 * 3 = 25 - 12 = 13.\nVì delta = 13 > 0, phương trình có hai nghiệm phân biệt.\nTheo định lý Vi-ét, tổng hai nghiệm x1 + x2 = -b/a.\nTrong trường hợp này, a = 1, b = -5, c = 3.\nVậy, x1 + x2 = -(-5)/1 = 5.\nTổng hai nghiệm của phương trình là 5.",
+        "nguon": "AI Generated"
+      },
+      {
+        "id": "d45-tn-05",
+        "loaiCau": "TN",
+        "chuyenDe": "Rút gọn biểu thức chứa căn",
+        "mucDo": "NB",
+        "diem": 0.25,
+        "noiDung": "Điều kiện xác định của biểu thức √(78 − 39x) là",
+        "phuongAn": [
+          "x ≤ 2",
+          "x ≥ 2",
+          "x < 2",
+          "x ≠ 2"
+        ],
+        "dapAnDung": 0,
+        "loiGiai": "Cần 78−39x≥0 ⟹ x≤2.",
+        "nguon": "Đề số 45 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "55546f00-cb3d-4b31-9591-e15ff47ee3bf",
+        "loaiCau": "TN",
+        "chuyenDe": "Rút gọn biểu thức chứa căn",
+        "mucDo": "TH",
+        "diem": 0.25,
+        "noiDung": "Rút gọn biểu thức `sqrt(48) - 2sqrt(75) + sqrt(12)`.",
+        "phuongAn": [
+          "-3sqrt(3)",
+          "-4sqrt(3)",
+          "-5sqrt(3)",
+          "sqrt(3)"
+        ],
+        "dapAnDung": 1,
+        "loiGiai": "Ta có:\n`sqrt(48) = sqrt(16 * 3) = 4sqrt(3)`\n`2sqrt(75) = 2 * sqrt(25 * 3) = 2 * 5sqrt(3) = 10sqrt(3)`\n`sqrt(12) = sqrt(4 * 3) = 2sqrt(3)`\nBiểu thức trở thành: `4sqrt(3) - 10sqrt(3) + 2sqrt(3) = (4 - 10 + 2)sqrt(3) = -4sqrt(3)`.",
+        "nguon": "AI Generated"
+      },
+      {
+        "id": "d7-tn-08",
+        "loaiCau": "TN",
+        "chuyenDe": "Hàm số - Đồ thị",
+        "mucDo": "NB",
+        "diem": 0.25,
+        "noiDung": "Cho hàm số y = (2/3)x² có đồ thị (P). Khẳng định nào sau đây đúng?",
+        "phuongAn": [
+          "(P) nằm phía trên trục hoành (trừ gốc tọa độ O)",
+          "(P) nằm phía dưới trục hoành",
+          "(P) là đường thẳng đi qua gốc tọa độ",
+          "(P) không đi qua gốc tọa độ"
+        ],
+        "dapAnDung": 0,
+        "loiGiai": "Vì a=2/3>0 nên y≥0 với mọi x, đồ thị nằm phía trên trục hoành (trừ đỉnh O).",
+        "hinhVe": {
+          "duongCong": [
+            {
+              "loai": "parabol",
+              "a": 0.6667
+            }
+          ]
+        },
+        "nguon": "Đề số 7 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d19-tn-07",
+        "loaiCau": "TN",
+        "chuyenDe": "Hàm số - Đồ thị",
+        "mucDo": "NB",
+        "diem": 0.25,
+        "noiDung": "Điểm nào sau đây thuộc đồ thị hàm số y = 15x²?",
+        "phuongAn": [
+          "(1; −15)",
+          "(1; 15)",
+          "(−1; −15)",
+          "(2; 15)"
+        ],
+        "dapAnDung": 1,
+        "loiGiai": "Thay x=1: y=15·1²=15, đúng bằng tung độ điểm (1;15).",
+        "hinhVe": {
+          "duongCong": [
+            {
+              "loai": "parabol",
+              "a": 15
+            }
+          ],
+          "diem": [
+            {
+              "x": 1,
+              "y": -15,
+              "label": "A"
+            },
+            {
+              "x": 1,
+              "y": 15,
+              "label": "B",
+              "dapAnDung": true
+            },
+            {
+              "x": -1,
+              "y": -15,
+              "label": "C"
+            },
+            {
+              "x": 2,
+              "y": 15,
+              "label": "D"
+            }
+          ]
+        },
+        "nguon": "Đề số 19 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d30-tn-10",
+        "loaiCau": "TN",
+        "chuyenDe": "Hình học phẳng",
+        "mucDo": "NB",
+        "diem": 0.25,
+        "noiDung": "Cho hai đường tròn (O; 57cm) và (O'; 20cm), biết OO'=37cm. Vị trí tương đối của hai đường tròn là",
+        "phuongAn": [
+          "Tiếp xúc trong",
+          "Tiếp xúc ngoài",
+          "Cắt nhau",
+          "Ở ngoài nhau"
+        ],
+        "dapAnDung": 0,
+        "loiGiai": "R−r=57−20=37cm=OO' nên hai đường tròn tiếp xúc trong.",
+        "nguon": "Đề số 30 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d53-tn-10",
+        "loaiCau": "TN",
+        "chuyenDe": "Hình học phẳng",
+        "mucDo": "NB",
+        "diem": 0.25,
+        "noiDung": "Cho hai đường tròn (O; 123cm) và (O'; 51cm), biết OO'=72cm. Vị trí tương đối của hai đường tròn là",
+        "phuongAn": [
+          "Tiếp xúc trong",
+          "Tiếp xúc ngoài",
+          "Cắt nhau",
+          "Ở ngoài nhau"
+        ],
+        "dapAnDung": 0,
+        "loiGiai": "R−r=123−51=72cm=OO' nên hai đường tròn tiếp xúc trong.",
+        "nguon": "Đề số 53 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d11-tn-11",
+        "loaiCau": "TN",
+        "chuyenDe": "Hình học phẳng",
+        "mucDo": "TH",
+        "diem": 0.25,
+        "noiDung": "Cho tam giác ABC nội tiếp đường tròn (O), biết góc BAC=42°. Số đo góc BOC (góc ở tâm chắn cung BC không chứa A) bằng",
+        "phuongAn": [
+          "84°",
+          "42°",
+          "138°",
+          "168°"
+        ],
+        "dapAnDung": 0,
+        "loiGiai": "Góc ở tâm gấp đôi góc nội tiếp cùng chắn một cung: góc BOC=2·42°=84°.",
+        "nguon": "Đề số 11 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "05830889-a9ad-4c31-b9ad-292aef320845",
+        "loaiCau": "TN",
+        "chuyenDe": "Xác suất - Thống kê",
+        "mucDo": "NB",
+        "diem": 0.25,
+        "noiDung": "Khảo sát điểm kiểm tra môn Toán (thang điểm 10) của một nhóm học sinh cho kết quả sau: 7, 8, 6, 7, 9, 8, 7, 10, 6, 7. Tần số của điểm 7 là bao nhiêu?",
+        "phuongAn": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "dapAnDung": 2,
+        "loiGiai": "Đếm số lần xuất hiện của điểm 7 trong dãy số liệu: có 4 lần (7, 7, 7, 7). Vậy tần số của điểm 7 là 4.",
+        "nguon": "AI Generated"
+      }
+    ],
+    "tuLuan": [
+      {
+        "id": "d49-tl-01",
+        "loaiCau": "TuLuan",
+        "chuyenDe": "Phương trình - Hệ phương trình",
+        "mucDo": "TH",
+        "diem": 0.75,
+        "noiDung": "Giải hệ phương trình {2x − y = 19; x + 2y = 22}.",
+        "loiGiai": "Từ 2x−y=19 ⟹ y=2x−19. Thế vào x+2y=22: x+2(2x−19)=22 ⟹ 5x=60 ⟹ x=12, y=5. Nghiệm (12;5).",
+        "nguon": "Đề số 49 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d44-tl-02",
+        "loaiCau": "TuLuan",
+        "chuyenDe": "Rút gọn biểu thức chứa căn",
+        "mucDo": "TH",
+        "diem": 0.75,
+        "noiDung": "Rút gọn biểu thức WW = (1/(√x − 37) − 1/(√x + 37))·(√x − 37), với x ≥ 0, x ≠ 1369.",
+        "loiGiai": "1/(√x−37)−1/(√x+37) = [(√x+37)−(√x−37)]/(x−1369) = 74/(x−1369). Vậy WW = [74/(x−1369)]·(√x−37) = 74/(√x+37).",
+        "nguon": "Đề số 44 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d43-tl-03",
+        "loaiCau": "TuLuan",
+        "chuyenDe": "Xác suất - Thống kê",
+        "mucDo": "TH",
+        "diem": 0.5,
+        "noiDung": "Một hộp có 55 tấm thẻ đánh số từ 1 đến 55. Rút ngẫu nhiên 1 thẻ. Tính xác suất rút được thẻ ghi số chia hết cho 11.",
+        "loiGiai": "Bội của 11 trong 1..55: 11,22,33,44,55 (5 số). Xác suất P = 5/55 = 1/11.",
+        "nguon": "Đề số 43 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "c1c4a5a6-5065-4422-8a99-b5c35070e80d",
+        "loaiCau": "TuLuan",
+        "chuyenDe": "Hình học không gian",
+        "mucDo": "VD",
+        "diem": 1.5,
+        "noiDung": "Một vật trang trí có hình dạng gồm một hình trụ và một hình nón ghép lại. Phần hình trụ có bán kính đáy 5 cm, chiều cao 10 cm. Phần hình nón có chung đáy với hình trụ và chiều cao là 12 cm.",
+        "ySteps": [
+          {
+            "nhan": "a)",
+            "noiDung": "Tính thể tích của phần hình trụ.",
+            "loiGiai": "Thể tích phần hình trụ V_trụ = πr²h_trụ.\nThay số: V_trụ = π * 5² * 10 = π * 25 * 10 = 250π (cm³).\nGiá trị xấp xỉ: V_trụ ≈ 250 * 3,14159 ≈ 785,4 cm³.",
+            "diem": 0.5
+          },
+          {
+            "nhan": "b)",
+            "noiDung": "Tính thể tích của phần hình nón.",
+            "loiGiai": "Thể tích phần hình nón V_nón = (1/3)πr²h_nón.\nThay số: V_nón = (1/3) * π * 5² * 12 = (1/3) * π * 25 * 12 = 100π (cm³).\nGiá trị xấp xỉ: V_nón ≈ 100 * 3,14159 ≈ 314,16 cm³.",
+            "diem": 0.5
+          },
+          {
+            "nhan": "c)",
+            "noiDung": "Tính tổng thể tích của vật trang trí.",
+            "loiGiai": "Tổng thể tích V_tổng = V_trụ + V_nón.\nV_tổng = 250π + 100π = 350π (cm³).\nGiá trị xấp xỉ: V_tổng ≈ 350 * 3,14159 ≈ 1099,56 cm³.",
+            "diem": 0.5
+          }
+        ],
+        "loiGiai": "Tổng quát: Tính thể tích của từng phần hình học (trụ và nón) rồi cộng lại để được tổng thể tích của vật thể ghép hình.",
+        "nguon": "AI Generated"
+      },
+      {
+        "id": "d72-tl-05",
+        "loaiCau": "TuLuan",
+        "chuyenDe": "Toán thực tế",
+        "mucDo": "VD",
+        "diem": 1,
+        "noiDung": "Một xưởng dự định sản xuất xong 24150 sản phẩm trong một số ngày quy định. Mỗi ngày xưởng làm được nhiều hơn dự định 5 sản phẩm nên hoàn thành sớm hơn 1 ngày.",
+        "ySteps": [
+          {
+            "nhan": "a)",
+            "noiDung": "Gọi x (sản phẩm/ngày, x>0) là năng suất dự định của xưởng. Biểu diễn theo x thời gian dự định và thời gian thực tế.",
+            "loiGiai": "Thời gian dự định: 24150/x (ngày). Thời gian thực tế: 24150/(x+5) (ngày).",
+            "diem": 0.5
+          },
+          {
+            "nhan": "b)",
+            "noiDung": "Lập phương trình và tìm năng suất dự định của xưởng.",
+            "loiGiai": "24150/x − 24150/(x+5) = 1 ⟺ 24150·5 = x(x+5) ⟺ 120750 = x²+5x ⟺ x²+5x−120750=0. Δ=25+483000=483025=695². x=(−5+695)/2=345. Vậy năng suất dự định là 345 sản phẩm/ngày.",
+            "diem": 0.5
+          }
+        ],
+        "nguon": "Đề số 72 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d18-tl-06",
+        "loaiCau": "TuLuan",
+        "chuyenDe": "Hình học phẳng",
+        "mucDo": "VDC",
+        "diem": 3,
+        "noiDung": "Cho đường tròn (O; R) đường kính AB. Điểm C thuộc đường tròn (O) sao cho AC = R√3 (C khác A, B). Gọi D là giao điểm của tiếp tuyến tại B với đường thẳng AC.",
+        "hinhHoc": {
+          "diem": [
+            {
+              "x": 0,
+              "y": 0,
+              "label": "O",
+              "viTriNhan": "bottom"
+            },
+            {
+              "x": -90,
+              "y": 0,
+              "label": "A",
+              "viTriNhan": "left"
+            },
+            {
+              "x": 90,
+              "y": 0,
+              "label": "B",
+              "viTriNhan": "right"
+            },
+            {
+              "x": 45,
+              "y": 77.94,
+              "label": "C",
+              "viTriNhan": "top"
+            }
+          ],
+          "duongTron": [
+            {
+              "tam": "O",
+              "diemTren": "A"
+            }
+          ],
+          "doan": [
+            {
+              "tu": "A",
+              "den": "B"
+            },
+            {
+              "tu": "A",
+              "den": "C"
+            },
+            {
+              "tu": "B",
+              "den": "C"
+            }
+          ]
+        },
+        "ySteps": [
+          {
+            "nhan": "a)",
+            "noiDung": "Chứng minh tam giác ACB vuông tại C và tính BC theo R.",
+            "loiGiai": "AB là đường kính nên góc ACB=90°. BC=√(AB²−AC²)=√(4R²−3R²)=R.",
+            "diem": 1
+          },
+          {
+            "nhan": "b)",
+            "noiDung": "Chứng minh ΔABD ∼ ΔACB, từ đó suy ra độ dài BD theo R.",
+            "loiGiai": "Tam giác ABD vuông tại B; tam giác ACB vuông tại C; hai tam giác cùng chung góc A nên ΔABD ∼ ΔACB (g-g), suy ra AB/AC=BD/CB, tức BD=CB·AB/AC=R·2R/(R√3)=2R/√3=2R√3/3.",
+            "diem": 1
+          },
+          {
+            "nhan": "c)",
+            "noiDung": "Tính diện tích tam giác ABD theo R.",
+            "loiGiai": "Diện tích ΔABD = ½·AB·BD = ½·2R·(2R√3/3) = 2R²√3/3.",
+            "diem": 1
+          }
+        ],
+        "nguon": "Đề số 18 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d65-tl-07",
+        "loaiCau": "TuLuan",
+        "chuyenDe": "Bất đẳng thức - Cực trị",
+        "mucDo": "VDC",
+        "diem": 0.5,
+        "noiDung": "Cho a, b, c là các số thực dương thỏa mãn a + b + c = 33. Tìm giá trị nhỏ nhất của biểu thức W = a² + b² + c² + ab + bc + ca.",
+        "loiGiai": "Ta có (a+b+c)²=a²+b²+c²+2(ab+bc+ca)=1089. Đặt q=ab+bc+ca ≤ 1089/3=363. Khi đó W=(1089−2q)+q=1089−q ≥ 1089−363=726. Dấu bằng khi a=b=c=11. Vậy GTNN của W là 726.",
+        "nguon": "Đề số 65 - biên soạn theo cấu trúc Phú Thọ"
+      }
+    ],
+    "id": "07155912-4035-49e9-ad53-b02a1de95306",
+    "taoLuc": "2026-07-04T17:04:29.975Z"
+  },
+  {
+    "userId": "admin",
+    "tenMaTran": "Chuẩn Phú Thọ (2026-2027)",
+    "meta": {
+      "soGdDt": "SỞ GIÁO DỤC VÀ ĐÀO TẠO ...",
+      "truong": "TRƯỜNG ...",
+      "namHoc": "2026 - 2027",
+      "thoiGian": "120 phút"
+    },
+    "tracNghiem": [
+      {
+        "id": "d80-tn-02",
+        "loaiCau": "TN",
+        "chuyenDe": "Phương trình - Hệ phương trình",
+        "mucDo": "NB",
+        "diem": 0.25,
+        "noiDung": "Phương trình x² − 98x + 2392 = 0 có hai nghiệm x₁, x₂. Theo định lí Vi-ét, x₁ + x₂ bằng",
+        "phuongAn": [
+          "98",
+          "2392",
+          "−98",
+          "−2392"
+        ],
+        "dapAnDung": 0,
+        "loiGiai": "Theo Vi-ét: x₁+x₂=98.",
+        "nguon": "Đề số 80 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "6b4bbe36-99e7-414f-bb7e-fc5fd516980f",
+        "loaiCau": "TN",
+        "chuyenDe": "Phương trình - Hệ phương trình",
+        "mucDo": "NB",
+        "diem": 0.25,
+        "noiDung": "Phương trình bậc hai x² + 4x + 4 = 0 có bao nhiêu nghiệm?",
+        "phuongAn": [
+          "Một nghiệm kép",
+          "Hai nghiệm phân biệt",
+          "Vô nghiệm",
+          "Ba nghiệm"
+        ],
+        "dapAnDung": 0,
+        "loiGiai": "Phương trình có a=1, b=4, c=4. Biệt thức Δ = b² - 4ac = 4² - 4(1)(4) = 16 - 16 = 0. Vì Δ = 0, phương trình có một nghiệm kép.",
+        "nguon": "AI Generated"
+      },
+      {
+        "id": "d5-tn-03",
+        "loaiCau": "TN",
+        "chuyenDe": "Phương trình - Hệ phương trình",
+        "mucDo": "TH",
+        "diem": 0.25,
+        "noiDung": "Hệ phương trình {3x − 2y = 5; x + 2y = 7} có nghiệm (x₀; y₀). Giá trị x₀ bằng",
+        "phuongAn": [
+          "3",
+          "2",
+          "5",
+          "7"
+        ],
+        "dapAnDung": 0,
+        "loiGiai": "Cộng hai phương trình: 4x=12 ⟹ x=3. Thế vào x+2y=7: y=2.",
+        "nguon": "Đề số 5 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "f5600e50-df8f-44c9-8f32-89c82a04b0d8",
+        "loaiCau": "TN",
+        "chuyenDe": "Phương trình - Hệ phương trình",
+        "mucDo": "TH",
+        "diem": 0.25,
+        "noiDung": "Tập nghiệm của phương trình $|2x - 1| = 5$ là:",
+        "phuongAn": [
+          "{3; -2}",
+          "{3}",
+          "{-2}",
+          "{±3}"
+        ],
+        "dapAnDung": 0,
+        "loiGiai": "Phương trình $|2x - 1| = 5$ tương đương với hai trường hợp sau:\nTrường hợp 1: $2x - 1 = 5$\n$2x = 5 + 1$\n$2x = 6$\n$x = 3$\nTrường hợp 2: $2x - 1 = -5$\n$2x = -5 + 1$\n$2x = -4$\n$x = -2$\nVậy, tập nghiệm của phương trình là {3; -2}.",
+        "nguon": "AI Generated"
+      },
+      {
+        "id": "d74-tn-05",
+        "loaiCau": "TN",
+        "chuyenDe": "Rút gọn biểu thức chứa căn",
+        "mucDo": "NB",
+        "diem": 0.25,
+        "noiDung": "Điều kiện xác định của biểu thức √(136 − 68x) là",
+        "phuongAn": [
+          "x ≤ 2",
+          "x ≥ 2",
+          "x < 2",
+          "x ≠ 2"
+        ],
+        "dapAnDung": 0,
+        "loiGiai": "Cần 136−68x≥0 ⟹ x≤2.",
+        "nguon": "Đề số 74 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d18-tn-06",
+        "loaiCau": "TN",
+        "chuyenDe": "Rút gọn biểu thức chứa căn",
+        "mucDo": "TH",
+        "diem": 0.25,
+        "noiDung": "Giá trị của biểu thức √147 − √27 + √12 bằng",
+        "phuongAn": [
+          "6√3",
+          "4√3",
+          "8√3",
+          "√3"
+        ],
+        "dapAnDung": 0,
+        "loiGiai": "√147=7√3, √27=3√3, √12=2√3. Biểu thức = 7√3−3√3+2√3 = 6√3.",
+        "nguon": "Đề số 18 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d75-tn-08",
+        "loaiCau": "TN",
+        "chuyenDe": "Hàm số - Đồ thị",
+        "mucDo": "NB",
+        "diem": 0.25,
+        "noiDung": "Cho hàm số y = (69/140)x² có đồ thị (P). Khẳng định nào sau đây đúng?",
+        "phuongAn": [
+          "(P) nằm phía trên trục hoành (trừ gốc tọa độ O)",
+          "(P) nằm phía dưới trục hoành",
+          "(P) là đường thẳng đi qua gốc tọa độ",
+          "(P) không đi qua gốc tọa độ"
+        ],
+        "dapAnDung": 0,
+        "loiGiai": "Vì a=69/140>0 nên y≥0 với mọi x, đồ thị nằm phía trên trục hoành (trừ đỉnh O).",
+        "hinhVe": {
+          "duongCong": [
+            {
+              "loai": "parabol",
+              "a": 0.4929
+            }
+          ]
+        },
+        "nguon": "Đề số 75 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d70-tn-07",
+        "loaiCau": "TN",
+        "chuyenDe": "Hàm số - Đồ thị",
+        "mucDo": "NB",
+        "diem": 0.25,
+        "noiDung": "Cho hàm số y = 16x − 11. Khẳng định nào sau đây đúng?",
+        "phuongAn": [
+          "Hàm số đồng biến trên ℝ vì a=16>0",
+          "Hàm số nghịch biến trên ℝ vì a=16>0",
+          "Đồ thị hàm số đi qua gốc tọa độ",
+          "Đồ thị hàm số song song với trục hoành"
+        ],
+        "dapAnDung": 0,
+        "loiGiai": "Hàm số bậc nhất y=ax+b đồng biến trên ℝ khi a>0. Ở đây a=16>0 nên hàm số đồng biến.",
+        "hinhVe": {
+          "duongCong": [
+            {
+              "loai": "duongThang",
+              "heSoGoc": 16,
+              "hangSo": -11
+            }
+          ]
+        },
+        "nguon": "Đề số 70 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d57-tn-09",
+        "loaiCau": "TN",
+        "chuyenDe": "Hình học phẳng",
+        "mucDo": "NB",
+        "diem": 0.25,
+        "noiDung": "Cho tam giác ABC vuông tại A, đường cao AH. Biết HB=10cm, HC=40cm. Độ dài AH bằng",
+        "phuongAn": [
+          "20cm",
+          "400cm",
+          "50cm",
+          "30cm"
+        ],
+        "dapAnDung": 0,
+        "loiGiai": "Hệ thức lượng: AH²=HB·HC=10·40=400 ⟹ AH=20cm.",
+        "nguon": "Đề số 57 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d79-tn-10",
+        "loaiCau": "TN",
+        "chuyenDe": "Hình học phẳng",
+        "mucDo": "NB",
+        "diem": 0.25,
+        "noiDung": "Cho hai đường tròn (O; 249cm) và (O'; 108cm), biết OO'=141cm. Vị trí tương đối của hai đường tròn là",
+        "phuongAn": [
+          "Tiếp xúc trong",
+          "Tiếp xúc ngoài",
+          "Cắt nhau",
+          "Ở ngoài nhau"
+        ],
+        "dapAnDung": 0,
+        "loiGiai": "R−r=249−108=141cm=OO' nên hai đường tròn tiếp xúc trong.",
+        "nguon": "Đề số 79 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d32-tn-11",
+        "loaiCau": "TN",
+        "chuyenDe": "Hình học phẳng",
+        "mucDo": "TH",
+        "diem": 0.25,
+        "noiDung": "Cho tam giác ABC nội tiếp đường tròn (O), biết góc BAC=57°. Số đo góc BOC (góc ở tâm chắn cung BC không chứa A) bằng",
+        "phuongAn": [
+          "114°",
+          "57°",
+          "123°",
+          "228°"
+        ],
+        "dapAnDung": 0,
+        "loiGiai": "Góc ở tâm gấp đôi góc nội tiếp cùng chắn một cung: góc BOC=2·57°=114°.",
+        "nguon": "Đề số 32 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d55-tn-12",
+        "loaiCau": "TN",
+        "chuyenDe": "Xác suất - Thống kê",
+        "mucDo": "NB",
+        "diem": 0.25,
+        "noiDung": "Kết quả khảo sát trái cây yêu thích của 40 học sinh: đỏ 26 học sinh; vàng 10 học sinh; xanh 4 học sinh. Số học sinh yêu thích màu đỏ là",
+        "phuongAn": [
+          "26",
+          "10",
+          "4",
+          "40"
+        ],
+        "dapAnDung": 0,
+        "loiGiai": "Đọc trực tiếp từ bảng số liệu: 26 học sinh.",
+        "nguon": "Đề số 55 - biên soạn theo cấu trúc Phú Thọ"
+      }
+    ],
+    "tuLuan": [
+      {
+        "id": "d83-tl-01",
+        "loaiCau": "TuLuan",
+        "chuyenDe": "Phương trình - Hệ phương trình",
+        "mucDo": "TH",
+        "diem": 0.75,
+        "noiDung": "Giải hệ phương trình {2x − y = 40; x + 3y = 69}.",
+        "loiGiai": "Từ 2x−y=40 ⟹ y=2x−40. Thế vào x+3y=69: x+3(2x−40)=69 ⟹ 7x=189 ⟹ x=27, y=14. Nghiệm (27;14).",
+        "nguon": "Đề số 83 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d43-tl-02",
+        "loaiCau": "TuLuan",
+        "chuyenDe": "Rút gọn biểu thức chứa căn",
+        "mucDo": "TH",
+        "diem": 0.75,
+        "noiDung": "Rút gọn biểu thức VV = (1/(√x − 36) − 1/(√x + 36))·(√x − 36), với x ≥ 0, x ≠ 1296.",
+        "loiGiai": "1/(√x−36)−1/(√x+36) = [(√x+36)−(√x−36)]/(x−1296) = 72/(x−1296). Vậy VV = [72/(x−1296)]·(√x−36) = 72/(√x+36).",
+        "nguon": "Đề số 43 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d78-tl-03",
+        "loaiCau": "TuLuan",
+        "chuyenDe": "Xác suất - Thống kê",
+        "mucDo": "TH",
+        "diem": 0.5,
+        "noiDung": "Một hộp có 121 tấm thẻ đánh số từ 1 đến 121. Rút ngẫu nhiên 1 thẻ. Tính xác suất rút được thẻ ghi số chính phương.",
+        "loiGiai": "Các số chính phương trong 1..121: 1,4,9,...,121 (11 số). Xác suất P = 11/121 = 1/11.",
+        "nguon": "Đề số 78 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d26-tl-04",
+        "loaiCau": "TuLuan",
+        "chuyenDe": "Hình học không gian",
+        "mucDo": "VD",
+        "diem": 0.5,
+        "noiDung": "Một hình trụ bán kính đáy 9cm, chiều cao 32cm chứa đầy nước. Người ta đổ hết nước sang các cốc hình nón bán kính đáy 9cm, chiều cao 12cm (mỗi cốc đầy nước). Hỏi cần ít nhất bao nhiêu cốc?",
+        "loiGiai": "Thể tích hình trụ: π·9²·32=2592π (cm³). Thể tích một cốc hình nón: (1/3)π·9²·12=324π (cm³). Số cốc cần: 2592π/324π=8 (cốc).",
+        "nguon": "Đề số 26 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d45-tl-05",
+        "loaiCau": "TuLuan",
+        "chuyenDe": "Toán thực tế",
+        "mucDo": "VD",
+        "diem": 1,
+        "noiDung": "Một xưởng dự định đóng gói xong 8610 sản phẩm trong một số ngày quy định. Mỗi ngày xưởng đóng gói được nhiều hơn dự định 5 sản phẩm nên hoàn thành sớm hơn 1 ngày.",
+        "ySteps": [
+          {
+            "nhan": "a)",
+            "noiDung": "Gọi x (sản phẩm/ngày, x>0) là năng suất dự định của xưởng. Biểu diễn theo x thời gian dự định và thời gian thực tế.",
+            "loiGiai": "Thời gian dự định: 8610/x (ngày). Thời gian thực tế: 8610/(x+5) (ngày).",
+            "diem": 0.5
+          },
+          {
+            "nhan": "b)",
+            "noiDung": "Lập phương trình và tìm năng suất dự định của xưởng.",
+            "loiGiai": "8610/x − 8610/(x+5) = 1 ⟺ 8610·5 = x(x+5) ⟺ 43050 = x²+5x ⟺ x²+5x−43050=0. Δ=25+172200=172225=415². x=(−5+415)/2=205. Vậy năng suất dự định là 205 sản phẩm/ngày.",
+            "diem": 0.5
+          }
+        ],
+        "nguon": "Đề số 45 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d23-tl-06",
+        "loaiCau": "TuLuan",
+        "chuyenDe": "Hình học phẳng",
+        "mucDo": "VDC",
+        "diem": 3,
+        "noiDung": "Cho đường tròn (O; R) đường kính AB cố định. Điểm M thay đổi trên đường tròn (O) (M khác A, B). Tiếp tuyến tại A, tại B và tại M của đường tròn (O) đôi một cắt nhau: tiếp tuyến tại A cắt tiếp tuyến tại M ở C, tiếp tuyến tại B cắt tiếp tuyến tại M ở D.",
+        "hinhHoc": {
+          "diem": [
+            {
+              "x": 0,
+              "y": 0,
+              "label": "O",
+              "viTriNhan": "bottom"
+            },
+            {
+              "x": -90,
+              "y": 0,
+              "label": "A",
+              "viTriNhan": "left"
+            },
+            {
+              "x": 90,
+              "y": 0,
+              "label": "B",
+              "viTriNhan": "right"
+            },
+            {
+              "x": -15.63,
+              "y": 88.63,
+              "label": "M",
+              "viTriNhan": "top"
+            },
+            {
+              "x": -90,
+              "y": 75.52,
+              "label": "C",
+              "viTriNhan": "left"
+            },
+            {
+              "x": 90,
+              "y": 107.26,
+              "label": "D",
+              "viTriNhan": "right"
+            }
+          ],
+          "duongTron": [
+            {
+              "tam": "O",
+              "diemTren": "A"
+            }
+          ],
+          "doan": [
+            {
+              "tu": "A",
+              "den": "B"
+            },
+            {
+              "tu": "A",
+              "den": "C"
+            },
+            {
+              "tu": "B",
+              "den": "D"
+            },
+            {
+              "tu": "C",
+              "den": "D"
+            },
+            {
+              "tu": "O",
+              "den": "M",
+              "net": "dashed"
+            }
+          ]
+        },
+        "ySteps": [
+          {
+            "nhan": "a)",
+            "noiDung": "Chứng minh bốn điểm A, C, M, O cùng thuộc một đường tròn.",
+            "loiGiai": "AC, MC là hai tiếp tuyến của (O) nên góc CAO = góc CMO = 90°. Suy ra A, M cùng nhìn đoạn CO dưới góc vuông, do đó A, C, M, O cùng thuộc đường tròn đường kính CO.",
+            "diem": 1
+          },
+          {
+            "nhan": "b)",
+            "noiDung": "Chứng minh CD = AC + BD.",
+            "loiGiai": "Vì CA, CM là hai tiếp tuyến kẻ từ C nên CA=CM; tương tự DB=DM. Vì C, M, D thẳng hàng nên CD=CM+MD=CA+DB.",
+            "diem": 1
+          },
+          {
+            "nhan": "c)",
+            "noiDung": "Chứng minh góc COD = 90°.",
+            "loiGiai": "OC là phân giác góc AOM và OD là phân giác góc BOM. Vì A, O, B thẳng hàng nên góc AOM+góc MOB=180°, suy ra góc COD=½góc AOM+½góc MOB=½·180°=90°.",
+            "diem": 1
+          }
+        ],
+        "nguon": "Đề số 23 - biên soạn theo cấu trúc Phú Thọ"
+      },
+      {
+        "id": "d54-tl-07",
+        "loaiCau": "TuLuan",
+        "chuyenDe": "Bất đẳng thức - Cực trị",
+        "mucDo": "VDC",
+        "diem": 0.5,
+        "noiDung": "Cho x, y là các số thực dương thỏa mãn x + y = 24. Tìm giá trị lớn nhất của biểu thức T = xy(x² + y²).",
+        "loiGiai": "Đặt s=x+y=24, p=xy (0<p≤s²/4=144). Ta có T=p(s²−2p)=576p−2p², đạt cực đại tại p=144 (đúng biên cho phép). Khi đó T=576·144−2·144²=82944−41472=41472. Dấu bằng khi x=y=12. Vậy GTLN của T là 41472.",
+        "nguon": "Đề số 54 - biên soạn theo cấu trúc Phú Thọ"
+      }
+    ],
+    "id": "7fcb19d9-25cb-4136-bad7-c40c5f70d9a2",
+    "taoLuc": "2026-07-04T18:35:29.223Z"
+  }
+]
